@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const roles = [
     "Data_&_Web_Research Specialist",
     "B2B_Lead_Generation_Expert",
-    "Excel_&_Data_Cleaning Analyst",
+    "Excel_&_Data_Cleaning_Analyst",
     "AI_Evaluator_&_Multilingual_Linguist",
     "Vibe_Coder_&_Devloper"
   ];
