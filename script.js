@@ -20,10 +20,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* 3. Typing Role Animation */
   const roles = [
-    "Data & Web Research Specialist",
-    "B2B Lead Generation Expert",
-    "Excel & Data Cleaning Analyst",
-    "AI Evaluator & Multilingual Linguist"
+    "Data_&_Web_Research Specialist",
+    "B2B_Lead_Generation_Expert",
+    "Excel_&_Data_Cleaning Analyst",
+    "AI_Evaluator_&_Multilingual_Linguist",
+    "Vibe_Coder_&_Devloper"
   ];
   const typedEl = document.getElementById("typedRole");
   let roleIdx = 0;
