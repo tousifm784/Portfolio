@@ -1035,6 +1035,10 @@ body {
   transform: translateY(-2px);
 }
 
+
+.platform-btn.github svg { color: #000; }
+.platform-btn.github:hover { border-color: #000; background: rgba(0, 0, 0, 0.08); }
+
 .platform-btn.upwork svg { color: #14a800; }
 .platform-btn.upwork:hover { border-color: #14a800; background: rgba(20, 168, 0, 0.08); }
 
